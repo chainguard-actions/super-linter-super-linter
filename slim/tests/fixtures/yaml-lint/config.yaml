@@ -1,6 +1,0 @@
----
-name: test-config
-version: "1.0"
-settings:
-  enabled: true
-  timeout: 30
